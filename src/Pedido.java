@@ -39,7 +39,7 @@ public class Pedido implements PedidoSubject {
     @Override
     public void notificarObservers() {
         for (PedidoObserver observer : observadores) {
-            observer.atualizar(this); // 🔥 CORREÇÃO
+            observer.atualizar(this);
         }
     }
 

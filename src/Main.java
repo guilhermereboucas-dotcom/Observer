@@ -1,7 +1,7 @@
 public class Main {
     public static void main(String[] args) {
 
-        Cliente cliente = new Cliente("Miquéias", "miq@email.com");
+        Cliente cliente = new Cliente("Guilherme", "gui@email.com");
 
         Pedido pedido = new Pedido(cliente, "PED-001", "CRIADO");
 
